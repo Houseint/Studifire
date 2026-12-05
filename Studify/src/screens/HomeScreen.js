@@ -10,7 +10,7 @@ import {
 } from 'react-native';
 
 import { getHomeStyles } from '../styles/screens/HomeScreenStyles';
-import { useTheme } from '../shared/theme/ThemeContext';
+import { useTheme } from '../shared/theme/ThemeContext'; 
 import Icon from '../components/common/Icon';
 import CardMateria from '../components/home/CardMateria';
 import Secao from '../components/home/Secao';
