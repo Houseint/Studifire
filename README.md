@@ -95,7 +95,7 @@ Studifire-2/
 ```bash
 # Clone o repositório
 git clone <URL_DO_REPOSITORIO>
-cd Studifire-2/Studify
+cd Studifire/Studify
 
 # Instale as dependências
 npm install
